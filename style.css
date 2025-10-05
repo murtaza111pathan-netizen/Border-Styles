@@ -1,0 +1,69 @@
+h1{
+    color: darkblue;
+    text-align: center;
+}
+
+h2{
+    color:black;
+    border: solid 4px darkblue;
+    box-shadow: 5px 5px 7px;
+    height: 45px;
+    margin: 15px auto;
+     width: 370px;
+    align-items: center; 
+    text-align: center; 
+}
+
+h4{
+    text-align: center;
+    font-weight: bold;
+}
+.box{
+    
+    /* margin: 30px;
+    /* border-radius: 8px; */
+    height: 45px;
+    width: 300px;
+    align-items: center;
+    text-align: center;
+    margin: 15px auto;
+    line-height: 47px;
+    font-size: large;
+    /* box-shadow: 4px 4px 12px; */
+    font-weight: bold;
+    color: black; */
+}
+
+
+.solid-border{
+    /* color: green; */
+  /* background-image: linear-gradient(to right,rgb(67, 67, 227),yellow); */
+ border: solid 4px darkblue;
+}
+
+.dotted-border{
+border:  dotted 3px rgb(56, 227, 56);
+}
+
+.dashed-border{
+border: dashed 3px brown;
+border-radius: 4px;
+}
+
+.double-border{
+border:  double 6px purple ;
+border-radius: 4px;
+}
+
+.groove-border{
+   border: groove 6px rgb(255, 166, 2);
+}
+
+.ridge-border{
+    border: ridge 5px darkgreen;
+}
+
+.inset-border{
+    border: inset 5px orangered;
+
+}
